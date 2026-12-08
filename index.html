@@ -926,6 +926,14 @@ main[hidden]{display:none}
       ch=SACK[Math.min(hh-1,Math.floor(r/sf))].charAt(Math.min(ww-1,Math.floor(c/sf)));if(ch==='.')continue;
       ctx.fillStyle=SACKH[ch];ctx.fillRect(ox+c,1+r,1,1);
     }
+  }},{id:'porsche',name:'Porsche für Finn',price:129911,draw:function(ctx,w,h){
+    ctx.fillStyle='#7fb8e6';ctx.fillRect(0,0,w,h);
+    ctx.fillStyle='#8fbf6a';ctx.fillRect(0,h-3,w,3);
+    ctx.fillStyle='#d93f3c';ctx.fillRect(2,18,26,5);ctx.fillRect(5,16,20,2);ctx.fillRect(9,13,11,3);ctx.fillRect(20,15,3,1);
+    ctx.fillStyle='#bfe3f7';ctx.fillRect(11,14,4,2);ctx.fillRect(16,14,3,2);
+    ctx.fillStyle='#fde58a';ctx.fillRect(26,19,2,1);
+    ctx.fillStyle='#1b2740';ctx.fillRect(5,21,6,6);ctx.fillRect(19,21,6,6);
+    ctx.fillStyle='#b9c3d4';ctx.fillRect(7,23,2,2);ctx.fillRect(21,23,2,2);
   }}],SHOP_SLOTS=6,buyArm=null,buyId=null;
   function buyDisarm(){if(buyArm){clearTimeout(buyArm);buyArm=null;}buyId=null;}
   function buy(it){
